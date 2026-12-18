@@ -5,20 +5,20 @@
 class LedgerBenchmarks < Formula
   desc ""
   homepage "https://formance.com"
-  version "2.3.25"
+  version "2.4.19"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/formancehq/ledger/releases/download/v2.3.25/ledger_darwin-amd64.tar.gz"
-      sha256 "9bccd846377c07a64c18ae309ba5e0e30069a2bd2849d2df39ec6d02c8b1ac5f"
+      url "https://github.com/formancehq/ledger/releases/download/v2.4.19/ledger_darwin-amd64.tar.gz"
+      sha256 "4f7d6001c51dc292572f18bb546b260c8a1022a082df120d594f8e3ade9bff50"
 
       define_method(:install) do
         bin.install "ledger-benchmarks"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/formancehq/ledger/releases/download/v2.3.25/ledger_darwin-arm64.tar.gz"
-      sha256 "a83c8c6e63c85350dbc027c971fe288833de7233646fe395953b05a4ba47800b"
+      url "https://github.com/formancehq/ledger/releases/download/v2.4.19/ledger_darwin-arm64.tar.gz"
+      sha256 "97787a7d3bf0b10db53c6e3895a083f1824822dcdc53ba34dd92e15eb64c67a8"
 
       define_method(:install) do
         bin.install "ledger-benchmarks"
@@ -28,15 +28,15 @@ class LedgerBenchmarks < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/formancehq/ledger/releases/download/v2.3.25/ledger_linux-amd64.tar.gz"
-      sha256 "55d7234e22a6e9d68e0e11fd3624594a1334963ee4a8fe4a21dd3ad202061414"
+      url "https://github.com/formancehq/ledger/releases/download/v2.4.19/ledger_linux-amd64.tar.gz"
+      sha256 "2553b49be6aefcb72f78c3da7d09bdbfff1a27fc18326e3d66c8cea4d7ddec02"
       define_method(:install) do
         bin.install "ledger-benchmarks"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/formancehq/ledger/releases/download/v2.3.25/ledger_linux-arm64.tar.gz"
-      sha256 "446b1cb1063b752fcfc287e70cffec05d647552a6c2827bdee215d26c6e850c5"
+      url "https://github.com/formancehq/ledger/releases/download/v2.4.19/ledger_linux-arm64.tar.gz"
+      sha256 "9504a55a868507618f56f18ba0efdb0a950ed3dec4b1e173513639f14a4ceebd"
       define_method(:install) do
         bin.install "ledger-benchmarks"
       end
