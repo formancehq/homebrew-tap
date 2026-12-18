@@ -5,12 +5,12 @@
 class FctlAT3 < Formula
   desc ""
   homepage "https://formance.com"
-  version "3.10.0"
+  version "3.10.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://brew.formance.com/v3.10.0/fctl_darwin-amd64.tar.gz"
-      sha256 "fcf1d9dbbf55cbff0961a7263a39cbbd426ab0a1a53776effe8c6f8f21d88fd9"
+      url "https://brew.formance.com/v3.10.1/fctl_darwin-amd64.tar.gz"
+      sha256 "625b923060f6b3bbf3010330b7334646ae0b0d8b9ba5298b49c2e6bd55091bb5"
 
       define_method(:install) do
         bin.install "fctl"
@@ -20,8 +20,8 @@ class FctlAT3 < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://brew.formance.com/v3.10.0/fctl_darwin-arm64.tar.gz"
-      sha256 "7a130dc7ddf4660f880bf87bf4d48e047919cc35eb767e468854416063a54884"
+      url "https://brew.formance.com/v3.10.1/fctl_darwin-arm64.tar.gz"
+      sha256 "aad0ebc3475cb0800e00524517e2884f9bc976650448314d4c3bfc5beec3bd24"
 
       define_method(:install) do
         bin.install "fctl"
@@ -34,8 +34,8 @@ class FctlAT3 < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://brew.formance.com/v3.10.0/fctl_linux-amd64.tar.gz"
-      sha256 "f0b3e9a8b79f9287f9e863edd005bd974c9f989c0e4ce6d2f850e46ffd2c6d26"
+      url "https://brew.formance.com/v3.10.1/fctl_linux-amd64.tar.gz"
+      sha256 "19ee19510372c177e790903ed5e07b79c82ef4ba3579aed3dac9268cc8f54ab8"
       define_method(:install) do
         bin.install "fctl"
         bash_completion.install "completions/fctl.bash" => "fctl"
@@ -44,8 +44,8 @@ class FctlAT3 < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://brew.formance.com/v3.10.0/fctl_linux-arm64.tar.gz"
-      sha256 "985b4ace38a053fbfed087005a36d2ac57e86f7606934e66dc0fa921bd78a61c"
+      url "https://brew.formance.com/v3.10.1/fctl_linux-arm64.tar.gz"
+      sha256 "b5c0e7e4da5086b590aa2b3ec71d4ddd1e5720b1d9cbb28123e18f0b76fc0448"
       define_method(:install) do
         bin.install "fctl"
         bash_completion.install "completions/fctl.bash" => "fctl"
@@ -57,19 +57,19 @@ class FctlAT3 < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      mirror "https://github.com/formancehq/fctl/releases/download/v3.10.0/fctl_darwin-amd64.tar.gz"
+      mirror "https://github.com/formancehq/fctl/releases/download/v3.10.1/fctl_darwin-amd64.tar.gz"
     end
     if Hardware::CPU.arm?
-      mirror "https://github.com/formancehq/fctl/releases/download/v3.10.0/fctl_darwin-arm64.tar.gz"
+      mirror "https://github.com/formancehq/fctl/releases/download/v3.10.1/fctl_darwin-arm64.tar.gz"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      mirror "https://github.com/formancehq/fctl/releases/download/v3.10.0/fctl_linux-amd64.tar.gz"
+      mirror "https://github.com/formancehq/fctl/releases/download/v3.10.1/fctl_linux-amd64.tar.gz"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      mirror "https://github.com/formancehq/fctl/releases/download/v3.10.0/fctl_linux-arm64.tar.gz"
+      mirror "https://github.com/formancehq/fctl/releases/download/v3.10.1/fctl_linux-arm64.tar.gz"
     end
   end
 
